@@ -1,0 +1,315 @@
+{
+  "id": "wifi",
+  "name": "WIFI",
+  "tagline": "internet gratuit și locuri de lucru",
+  "singular": "Loc",
+  "icon": "📶",
+  "color": "#01579b",
+  "data": "https://chiuta.ro/vatra-date/wifi/",
+  "tag": "vatra-wifi",
+  "version": "0.6.0",
+  "fields": {
+    "internet_access": "Internet",
+    "internet_access:fee": "Internet cu plată",
+    "internet_access:ssid": "Rețea",
+    "amenity": "Tip",
+    "wheelchair": "Acces cu scaun rulant",
+    "opening_hours": "Program",
+    "phone": "Telefon"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "wlan": "Wi-Fi",
+    "customers": "doar clienți",
+    "library": "bibliotecă",
+    "coworking_space": "spațiu de coworking",
+    "cafe": "cafenea"
+  },
+  "reports": {
+    "ok": "✅ Merge",
+    "broken": "📵 Internet nefuncțional",
+    "closed": "⛔ Închis"
+  },
+  "bad": [
+    "broken",
+    "closed"
+  ],
+  "filters": [
+    {
+      "id": "free",
+      "tag": "internet_access:fee",
+      "value": "no",
+      "label": "📶 Internet gratuit"
+    },
+    {
+      "id": "lib",
+      "tag": "amenity",
+      "value": "library",
+      "label": "📚 Biblioteci"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "free internet and places to work",
+      "singular": "Place",
+      "fields": {
+        "internet_access": "Internet",
+        "internet_access:fee": "Paid internet",
+        "internet_access:ssid": "Network",
+        "amenity": "Type",
+        "wheelchair": "Wheelchair access",
+        "opening_hours": "Hours",
+        "phone": "Phone"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "wlan": "Wi-Fi",
+        "customers": "customers only",
+        "library": "library",
+        "coworking_space": "coworking space",
+        "cafe": "café"
+      },
+      "reports": {
+        "ok": "✅ Works",
+        "broken": "📵 No internet",
+        "closed": "⛔ Closed"
+      },
+      "filters": {
+        "free": "📶 Free internet",
+        "lib": "📚 Libraries"
+      }
+    },
+    "hu": {
+      "tagline": "ingyen internet és munkahelyek",
+      "singular": "Hely",
+      "fields": {
+        "internet_access": "Internet",
+        "internet_access:fee": "Fizetős internet",
+        "internet_access:ssid": "Hálózat",
+        "amenity": "Típus",
+        "wheelchair": "Kerekesszékkel",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "wlan": "Wi-Fi",
+        "customers": "csak vendégeknek",
+        "library": "könyvtár",
+        "coworking_space": "közösségi iroda",
+        "cafe": "kávézó"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "broken": "📵 Nincs internet",
+        "closed": "⛔ Zárva"
+      },
+      "filters": {
+        "free": "📶 Ingyen internet",
+        "lib": "📚 Könyvtárak"
+      }
+    },
+    "de": {
+      "tagline": "freies Internet und Arbeitsplätze",
+      "singular": "Ort",
+      "fields": {
+        "internet_access": "Internet",
+        "internet_access:fee": "Internet kostenpflichtig",
+        "internet_access:ssid": "Netzwerk",
+        "amenity": "Art",
+        "wheelchair": "Rollstuhlzugang",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "wlan": "WLAN",
+        "customers": "nur für Kunden",
+        "library": "Bibliothek",
+        "coworking_space": "Coworking-Space",
+        "cafe": "Café"
+      },
+      "reports": {
+        "ok": "✅ Funktioniert",
+        "broken": "📵 Kein Internet",
+        "closed": "⛔ Geschlossen"
+      },
+      "filters": {
+        "free": "📶 Gratis-Internet",
+        "lib": "📚 Bibliotheken"
+      }
+    },
+    "fr": {
+      "tagline": "internet gratuit et lieux pour travailler",
+      "singular": "Lieu",
+      "fields": {
+        "internet_access": "Internet",
+        "internet_access:fee": "Internet payant",
+        "internet_access:ssid": "Réseau",
+        "amenity": "Type",
+        "wheelchair": "Accès fauteuil",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "wlan": "Wi-Fi",
+        "customers": "clients seulement",
+        "library": "bibliothèque",
+        "coworking_space": "espace de coworking",
+        "cafe": "café"
+      },
+      "reports": {
+        "ok": "✅ Fonctionne",
+        "broken": "📵 Pas d’internet",
+        "closed": "⛔ Fermé"
+      },
+      "filters": {
+        "free": "📶 Internet gratuit",
+        "lib": "📚 Bibliothèques"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde am net și o masă?",
+      "lead": "Locuri cu internet gratuit, biblioteci și spații de coworking din România, așa cum sunt marcate în OpenStreetMap.",
+      "cards": [
+        [
+          "📚",
+          "Loc de lucru",
+          "Biblioteci și coworking, pe aceeași hartă."
+        ],
+        [
+          "📵",
+          "Nu merge netul?",
+          "Raportează dintr-o apăsare."
+        ]
+      ],
+      "faq": [
+        [
+          "Totul e gratuit?",
+          "Nu neapărat. Coworkingul este adesea cu plată, iar unele localuri cer o comandă. Întreabă la fața locului."
+        ],
+        [
+          "Rețelele sunt sigure?",
+          "Aplicația nu le verifică. Pe Wi-Fi public evită operațiunile sensibile."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where do I get Wi-Fi and a desk?",
+      "lead": "Places with free internet, libraries and coworking spaces in Romania, as tagged in OpenStreetMap.",
+      "cards": [
+        [
+          "📚",
+          "A place to work",
+          "Libraries and coworking on one map."
+        ],
+        [
+          "📵",
+          "No signal?",
+          "Report it with one tap."
+        ]
+      ],
+      "faq": [
+        [
+          "Is everything free?",
+          "Not necessarily. Coworking is often paid and some venues expect an order. Ask on site."
+        ],
+        [
+          "Are the networks safe?",
+          "The app does not check them. Avoid sensitive tasks on public Wi-Fi."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol van net és asztal?",
+      "lead": "Ingyen internetes helyek, könyvtárak és közösségi irodák Romániában az OpenStreetMap jelölései szerint.",
+      "cards": [
+        [
+          "📚",
+          "Hely a munkához",
+          "Könyvtárak és közösségi irodák egy térképen."
+        ],
+        [
+          "📵",
+          "Nincs net?",
+          "Jelentsd egy koppintással."
+        ]
+      ],
+      "faq": [
+        [
+          "Minden ingyenes?",
+          "Nem feltétlenül. A közösségi iroda gyakran fizetős, és van, ahol rendelni kell. Kérdezz a helyszínen."
+        ],
+        [
+          "Biztonságosak a hálózatok?",
+          "Az alkalmazás nem ellenőrzi. Nyilvános Wi-Fin kerüld az érzékeny műveleteket."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo gibt es WLAN und einen Tisch?",
+      "lead": "Orte mit freiem Internet, Bibliotheken und Coworking-Spaces in Rumänien laut OpenStreetMap.",
+      "cards": [
+        [
+          "📚",
+          "Platz zum Arbeiten",
+          "Bibliotheken und Coworking auf einer Karte."
+        ],
+        [
+          "📵",
+          "Kein Netz?",
+          "Mit einem Tipp melden."
+        ]
+      ],
+      "faq": [
+        [
+          "Ist alles kostenlos?",
+          "Nicht unbedingt. Coworking kostet oft, manche Lokale erwarten eine Bestellung. Frag vor Ort."
+        ],
+        [
+          "Sind die Netze sicher?",
+          "Die App prüft sie nicht. Im öffentlichen WLAN nichts Sensibles erledigen."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où trouver du Wi-Fi et une table ?",
+      "lead": "Lieux avec internet gratuit, bibliothèques et espaces de coworking en Roumanie selon OpenStreetMap.",
+      "cards": [
+        [
+          "📚",
+          "Un lieu pour travailler",
+          "Bibliothèques et coworking sur une même carte."
+        ],
+        [
+          "📵",
+          "Pas de réseau ?",
+          "Signalez-le d’un geste."
+        ]
+      ],
+      "faq": [
+        [
+          "Tout est-il gratuit ?",
+          "Pas forcément. Le coworking est souvent payant et certains lieux attendent une commande."
+        ],
+        [
+          "Les réseaux sont-ils sûrs ?",
+          "L’application ne les vérifie pas. Évitez les opérations sensibles en Wi-Fi public."
+        ]
+      ]
+    }
+  }
+}
