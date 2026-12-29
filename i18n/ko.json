@@ -1,0 +1,58 @@
+{
+ "tagline": "무료 인터넷과 일할 곳",
+ "singular": "장소",
+ "fields": {
+  "internet_access": "인터넷",
+  "internet_access:fee": "유료 인터넷",
+  "internet_access:ssid": "네트워크",
+  "amenity": "유형",
+  "wheelchair": "휠체어 접근",
+  "opening_hours": "이용 시간",
+  "phone": "전화"
+ },
+ "reports": {
+  "ok": "✅ 잘 됨",
+  "broken": "📵 인터넷 안 됨",
+  "closed": "⛔ 닫힘"
+ },
+ "landing": {
+  "headline": "Wi-Fi와 책상은 어디에 있을까요?",
+  "lead": "OpenStreetMap에 표시된 루마니아의 무료 인터넷 장소, 도서관, 코워킹 공간이에요.",
+  "cards": [
+   [
+    "📚",
+    "일할 곳",
+    "도서관과 코워킹 공간을 지도 하나에서."
+   ],
+   [
+    "📵",
+    "신호가 없나요?",
+    "한 번 눌러 제보하세요."
+   ]
+  ],
+  "faq": [
+   [
+    "모두 무료인가요?",
+    "꼭 그렇지는 않아요. 코워킹은 유료인 경우가 많고, 주문이 필요한 곳도 있어요. 현장에서 문의하세요."
+   ],
+   [
+    "네트워크는 안전한가요?",
+    "앱은 네트워크를 검사하지 않아요. 공용 Wi-Fi에서는 민감한 작업을 피하세요."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "예",
+  "no": "아니요",
+  "limited": "제한적",
+  "wlan": "Wi-Fi",
+  "customers": "고객 전용",
+  "library": "도서관",
+  "coworking_space": "코워킹 공간",
+  "cafe": "카페"
+ },
+ "filters": {
+  "free": "📶 무료 인터넷",
+  "lib": "📚 도서관"
+ }
+}

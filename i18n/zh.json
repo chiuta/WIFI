@@ -1,0 +1,58 @@
+{
+ "tagline": "免费上网和办公地点",
+ "singular": "地点",
+ "fields": {
+  "internet_access": "网络",
+  "internet_access:fee": "网络收费",
+  "internet_access:ssid": "网络名称",
+  "amenity": "类型",
+  "wheelchair": "轮椅通行",
+  "opening_hours": "开放时间",
+  "phone": "电话"
+ },
+ "reports": {
+  "ok": "✅ 可用",
+  "broken": "📵 没网",
+  "closed": "⛔ 关闭"
+ },
+ "landing": {
+  "headline": "哪里有 Wi-Fi 和桌子？",
+  "lead": "罗马尼亚提供免费网络的场所、图书馆和共享办公空间（按 OpenStreetMap 标注）。",
+  "cards": [
+   [
+    "📚",
+    "办公学习",
+    "图书馆和共享办公在同一张地图上。"
+   ],
+   [
+    "📵",
+    "没信号？",
+    "一键报告。"
+   ]
+  ],
+  "faq": [
+   [
+    "全都免费吗？",
+    "不一定。共享办公常常收费，有些场所要求消费。请现场询问。"
+   ],
+   [
+    "网络安全吗？",
+    "应用不做检查。请避免在公共 Wi-Fi 上进行敏感操作。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "wlan": "Wi-Fi",
+  "customers": "仅限顾客",
+  "library": "图书馆",
+  "coworking_space": "共享办公空间",
+  "cafe": "咖啡馆"
+ },
+ "filters": {
+  "free": "📶 免费网络",
+  "lib": "📚 图书馆"
+ }
+}

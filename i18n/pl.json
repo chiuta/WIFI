@@ -1,0 +1,58 @@
+{
+ "tagline": "darmowy internet i miejsca do pracy",
+ "singular": "Miejsce",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Płatny internet",
+  "internet_access:ssid": "Sieć",
+  "amenity": "Typ",
+  "wheelchair": "Dostęp dla wózków",
+  "opening_hours": "Godziny",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "broken": "📵 Brak internetu",
+  "closed": "⛔ Zamknięte"
+ },
+ "landing": {
+  "headline": "Gdzie złapać Wi-Fi i znaleźć biurko?",
+  "lead": "Miejsca z darmowym internetem, biblioteki i przestrzenie coworkingowe w Rumunii, tak jak oznaczono je w OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Miejsce do pracy",
+    "Biblioteki i coworking na jednej mapie."
+   ],
+   [
+    "📵",
+    "Brak sieci?",
+    "Zgłoś to jednym dotknięciem."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy wszystko jest darmowe?",
+    "Niekoniecznie. Coworking bywa płatny, a niektóre lokale oczekują zamówienia. Zapytaj na miejscu."
+   ],
+   [
+    "Czy sieci są bezpieczne?",
+    "Aplikacja ich nie sprawdza. W publicznym Wi-Fi unikaj wrażliwych operacji."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "wlan": "Wi-Fi",
+  "customers": "tylko dla klientów",
+  "library": "biblioteka",
+  "coworking_space": "przestrzeń coworkingowa",
+  "cafe": "kawiarnia"
+ },
+ "filters": {
+  "free": "📶 Darmowy internet",
+  "lib": "📚 Biblioteki"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "tagline": "parasız internet ve çalışmaq içün yerler",
+ "singular": "Yer",
+ "fields": {
+  "internet_access": "İnternet",
+  "internet_access:fee": "Tölevli internet",
+  "internet_access:ssid": "Ağ",
+  "amenity": "Çeşit",
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "broken": "📵 İnternet yoq",
+  "closed": "⛔ Qapalı"
+ },
+ "landing": {
+  "headline": "Wi-Fi ve masa qayda bar?",
+  "lead": "Romaniyada parasız internetli yerler, kitaphaneler ve coworking mekânları, OpenStreetMap'te belgilengeni kibi.",
+  "cards": [
+   [
+    "📚",
+    "Çalışmaq içün yer",
+    "Kitaphaneler ve coworking bir haritada."
+   ],
+   [
+    "📵",
+    "İnternet yoqmı?",
+    "Bir basuvnen bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Er şey parasızmı?",
+    "Er vaqıt degil. Coworking çoq allarda tölevli, bazı yerlerde ise sipariş beklene. Yerinde sora."
+   ],
+   [
+    "Ağlar havfsızmı?",
+    "Programma olarnı teşkermey. Umumiy Wi-Fi'da nazik işlerden qaçın."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "wlan": "Wi-Fi",
+  "customers": "tek müşterilerge",
+  "library": "kitaphane",
+  "coworking_space": "coworking mekânı",
+  "cafe": "qavehane"
+ },
+ "filters": {
+  "free": "📶 Parasız internet",
+  "lib": "📚 Kitaphaneler"
+ }
+}

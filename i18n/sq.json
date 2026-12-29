@@ -1,0 +1,58 @@
+{
+ "tagline": "internet falas dhe vende pune",
+ "singular": "Vend",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet me pagesë",
+  "internet_access:ssid": "Rrjeti",
+  "amenity": "Lloji",
+  "wheelchair": "Qasje me karrocë",
+  "opening_hours": "Orari",
+  "phone": "Telefoni"
+ },
+ "reports": {
+  "ok": "✅ Punon",
+  "broken": "📵 S'ka internet",
+  "closed": "⛔ Mbyllur"
+ },
+ "landing": {
+  "headline": "Ku gjej Wi-Fi dhe një tryezë?",
+  "lead": "Vende me internet falas, biblioteka dhe hapësira coworking në Rumani, siç janë shënuar në OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Vend për të punuar",
+    "Biblioteka dhe coworking në një hartë."
+   ],
+   [
+    "📵",
+    "S'ka sinjal?",
+    "Raportoje me një prekje."
+   ]
+  ],
+  "faq": [
+   [
+    "A është gjithçka falas?",
+    "Jo domosdoshmërisht. Coworking shpesh është me pagesë dhe disa lokale presin që të porosisësh. Pyet aty."
+   ],
+   [
+    "A janë të sigurta rrjetet?",
+    "Aplikacioni nuk i kontrollon. Shmang veprimet e ndjeshme në Wi-Fi publik."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "wlan": "Wi-Fi",
+  "customers": "vetëm klientët",
+  "library": "bibliotekë",
+  "coworking_space": "hapësirë coworking",
+  "cafe": "kafene"
+ },
+ "filters": {
+  "free": "📶 Internet falas",
+  "lib": "📚 Biblioteka"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "tagline": "internet zdarma a místa k práci",
+ "singular": "Místo",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Placený internet",
+  "internet_access:ssid": "Síť",
+  "amenity": "Typ",
+  "wheelchair": "Přístup na vozíku",
+  "opening_hours": "Otevírací doba",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "broken": "📵 Nejde internet",
+  "closed": "⛔ Zavřeno"
+ },
+ "landing": {
+  "headline": "Kde najdu Wi-Fi a stůl?",
+  "lead": "Místa s internetem zdarma, knihovny a coworkingová centra v Rumunsku podle značení v OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Místo k práci",
+    "Knihovny a coworkingy na jedné mapě."
+   ],
+   [
+    "📵",
+    "Nejde signál?",
+    "Nahlaste to jedním klepnutím."
+   ]
+  ],
+  "faq": [
+   [
+    "Je všechno zdarma?",
+    "Ne nutně. Coworking bývá placený a v některých podnicích se čeká, že si něco objednáte. Zeptejte se na místě."
+   ],
+   [
+    "Jsou sítě bezpečné?",
+    "Aplikace je neověřuje. Na veřejné Wi-Fi nedělejte nic citlivého."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "wlan": "Wi-Fi",
+  "customers": "jen pro zákazníky",
+  "library": "knihovna",
+  "coworking_space": "coworking",
+  "cafe": "kavárna"
+ },
+ "filters": {
+  "free": "📶 Internet zdarma",
+  "lib": "📚 Knihovny"
+ }
+}

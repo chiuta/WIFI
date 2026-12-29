@@ -1,0 +1,58 @@
+{
+ "tagline": "interrete gratuitum et loci ad laborandum",
+ "singular": "Locus",
+ "fields": {
+  "internet_access": "Interrete",
+  "internet_access:fee": "Interrete venale",
+  "internet_access:ssid": "Rete",
+  "amenity": "Genus",
+  "wheelchair": "Aditus sellae rotatili",
+  "opening_hours": "Horae",
+  "phone": "Telephonum"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "broken": "📵 Sine interreti",
+  "closed": "⛔ Clausum"
+ },
+ "landing": {
+  "headline": "Ubi Wi-Fi et mensam inveniam?",
+  "lead": "Loci cum interreti gratuito, bibliothecae et spatia communis laboris in Romania, ut in OpenStreetMap notantur.",
+  "cards": [
+   [
+    "📚",
+    "Locus laborandi",
+    "Bibliothecae et spatia communis laboris in una tabula."
+   ],
+   [
+    "📵",
+    "Nullum signum?",
+    "Uno tactu nuntia."
+   ]
+  ],
+  "faq": [
+   [
+    "Suntne omnia gratuita?",
+    "Non necessario. Spatia laboris saepe pretium postulant et quaedam tabernae ut aliquid emas exspectant. In loco interroga."
+   ],
+   [
+    "Suntne retia tuta?",
+    "Applicatio ea non inspicit. In Wi-Fi publico res secretas vita."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "wlan": "Wi-Fi",
+  "customers": "tantum emptoribus",
+  "library": "bibliotheca",
+  "coworking_space": "spatium communis laboris",
+  "cafe": "thermopolium"
+ },
+ "filters": {
+  "free": "📶 Interrete gratuitum",
+  "lib": "📚 Bibliothecae"
+ }
+}

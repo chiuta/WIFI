@@ -1,0 +1,58 @@
+{
+ "tagline": "internet bi lovenqo thaj thana vaś buti",
+ "singular": "Than",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Pokinimasqo internet",
+  "internet_access:ssid": "Rèţa",
+  "amenity": "Tipo",
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "opening_hours": "Programo",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "broken": "📵 Naj internet",
+  "closed": "⛔ Phandlo"
+ },
+ "landing": {
+  "headline": "Kaj arakhav Wi-Fi thaj jekh mesali?",
+  "lead": "Thana internetosa bi lovenqo, bibliotèke thaj coworking thana ande Rumùnia, sar si markome ande OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Than vaś buti",
+    "Bibliotèke thaj coworking pe jekh harta."
+   ],
+   [
+    "📵",
+    "Naj semnàlo?",
+    "Phen jekhe pićimnaça."
+   ]
+  ],
+  "faq": [
+   [
+    "Sa si bi lovenqo?",
+    "Na sagda. O coworking but data pokinel pes thaj varesave thana aźukeren te mangĕs vareso. Puć po than."
+   ],
+   [
+    "E rèţe si bi darako?",
+    "I aplikàcia na dikhel len. Na ker sensitivne bută po publikano Wi-Fi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "wlan": "Wi-Fi",
+  "customers": "numa vaś klientur",
+  "library": "bibliotèka",
+  "coworking_space": "coworking than",
+  "cafe": "kafenèa"
+ },
+ "filters": {
+  "free": "📶 Internet bi lovenqo",
+  "lib": "📚 Bibliotèke"
+ }
+}

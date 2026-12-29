@@ -1,0 +1,58 @@
+{
+ "tagline": "internet grátis e sítios para trabalhar",
+ "singular": "Local",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet paga",
+  "internet_access:ssid": "Rede",
+  "amenity": "Tipo",
+  "wheelchair": "Acesso em cadeira de rodas",
+  "opening_hours": "Horário",
+  "phone": "Telefone"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "📵 Sem internet",
+  "closed": "⛔ Fechado"
+ },
+ "landing": {
+  "headline": "Onde há Wi-Fi e uma mesa?",
+  "lead": "Locais com internet grátis, bibliotecas e espaços de coworking na Roménia, tal como marcados no OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Um sítio para trabalhar",
+    "Bibliotecas e coworking num só mapa."
+   ],
+   [
+    "📵",
+    "Sem sinal?",
+    "Reporta com um toque."
+   ]
+  ],
+  "faq": [
+   [
+    "É tudo grátis?",
+    "Não necessariamente. O coworking é muitas vezes pago e alguns estabelecimentos esperam que consumas. Pergunta no local."
+   ],
+   [
+    "As redes são seguras?",
+    "A aplicação não as verifica. Evita tarefas sensíveis em Wi-Fi público."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "wlan": "Wi-Fi",
+  "customers": "só para clientes",
+  "library": "biblioteca",
+  "coworking_space": "espaço de coworking",
+  "cafe": "café"
+ },
+ "filters": {
+  "free": "📶 Internet grátis",
+  "lib": "📚 Bibliotecas"
+ }
+}

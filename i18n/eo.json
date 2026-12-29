@@ -1,0 +1,58 @@
+{
+ "tagline": "senpaga interreto kaj laborlokoj",
+ "singular": "Loko",
+ "fields": {
+  "internet_access": "Interreto",
+  "internet_access:fee": "Pagenda interreto",
+  "internet_access:ssid": "Reto",
+  "amenity": "Speco",
+  "wheelchair": "Rulseĝa aliro",
+  "opening_hours": "Horaro",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "broken": "📵 Sen interreto",
+  "closed": "⛔ Fermita"
+ },
+ "landing": {
+  "headline": "Kie mi trovos Wi-Fi kaj tablon?",
+  "lead": "Lokoj kun senpaga interreto, bibliotekoj kaj kunlaborejoj en Rumanio, kiel markite en OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Loko por labori",
+    "Bibliotekoj kaj kunlaborejoj sur unu mapo."
+   ],
+   [
+    "📵",
+    "Ĉu neniu signalo?",
+    "Raportu ĝin per unu tuŝo."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu ĉio estas senpaga?",
+    "Ne nepre. Kunlaborejoj ofte estas pagendaj, kaj iuj ejoj atendas mendon. Demandu surloke."
+   ],
+   [
+    "Ĉu la retoj estas sekuraj?",
+    "La aplikaĵo ne kontrolas ilin. Evitu sentemajn agojn per publika Wi-Fi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "wlan": "Wi-Fi",
+  "customers": "nur por klientoj",
+  "library": "biblioteko",
+  "coworking_space": "kunlaborejo",
+  "cafe": "kafejo"
+ },
+ "filters": {
+  "free": "📶 Senpaga interreto",
+  "lib": "📚 Bibliotekoj"
+ }
+}

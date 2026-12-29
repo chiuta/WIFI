@@ -1,0 +1,58 @@
+{
+ "tagline": "internet gratis e posti per lavorare",
+ "singular": "Luogo",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet a pagamento",
+  "internet_access:ssid": "Rete",
+  "amenity": "Tipo",
+  "wheelchair": "Accesso in carrozzina",
+  "opening_hours": "Orari",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Funziona",
+  "broken": "📵 Niente internet",
+  "closed": "⛔ Chiuso"
+ },
+ "landing": {
+  "headline": "Dove trovo Wi-Fi e un tavolo?",
+  "lead": "Luoghi con internet gratis, biblioteche e spazi di coworking in Romania, come indicati in OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Un posto per lavorare",
+    "Biblioteche e coworking su un’unica mappa."
+   ],
+   [
+    "📵",
+    "Niente segnale?",
+    "Segnalalo con un tocco."
+   ]
+  ],
+  "faq": [
+   [
+    "È tutto gratis?",
+    "Non per forza. Il coworking spesso si paga e in alcuni locali si deve consumare. Chiedi sul posto."
+   ],
+   [
+    "Le reti sono sicure?",
+    "L’app non le controlla. Evita operazioni delicate sul Wi-Fi pubblico."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "wlan": "Wi-Fi",
+  "customers": "solo clienti",
+  "library": "biblioteca",
+  "coworking_space": "spazio di coworking",
+  "cafe": "caffè"
+ },
+ "filters": {
+  "free": "📶 Internet gratis",
+  "lib": "📚 Biblioteche"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "tagline": "ücretsiz internet ve çalışılacak yerler",
+ "singular": "Yer",
+ "fields": {
+  "internet_access": "İnternet",
+  "internet_access:fee": "Ücretli internet",
+  "internet_access:ssid": "Ağ",
+  "amenity": "Tür",
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "opening_hours": "Saatler",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Çalışıyor",
+  "broken": "📵 İnternet yok",
+  "closed": "⛔ Kapalı"
+ },
+ "landing": {
+  "headline": "Wi-Fi ve çalışma masası nerede?",
+  "lead": "Romanya'da ücretsiz internet olan yerler, kütüphaneler ve ortak çalışma alanları, OpenStreetMap'te etiketlendiği gibi.",
+  "cards": [
+   [
+    "📚",
+    "Çalışacak bir yer",
+    "Kütüphaneler ve ortak çalışma alanları tek haritada."
+   ],
+   [
+    "📵",
+    "İnternet yok mu?",
+    "Tek dokunuşla bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Her şey ücretsiz mi?",
+    "Her zaman değil. Ortak çalışma alanları çoğunlukla ücretlidir, bazı mekânlar sipariş bekler. Yerinde sor."
+   ],
+   [
+    "Ağlar güvenli mi?",
+    "Uygulama ağları denetlemez. Herkese açık Wi-Fi'da hassas işlemlerden kaçın."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "wlan": "Wi-Fi",
+  "customers": "yalnızca müşteriler",
+  "library": "kütüphane",
+  "coworking_space": "ortak çalışma alanı",
+  "cafe": "kafe"
+ },
+ "filters": {
+  "free": "📶 Ücretsiz internet",
+  "lib": "📚 Kütüphaneler"
+ }
+}
