@@ -1,0 +1,58 @@
+{
+ "tagline": "internet gratis dan tempat bekerja",
+ "singular": "Tempat",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet berbayar",
+  "internet_access:ssid": "Jaringan",
+  "amenity": "Jenis",
+  "wheelchair": "Akses kursi roda",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "broken": "📵 Tidak ada internet",
+  "closed": "⛔ Tutup"
+ },
+ "landing": {
+  "headline": "Di mana ada Wi-Fi dan meja?",
+  "lead": "Tempat dengan internet gratis, perpustakaan, dan ruang kerja bersama di Rumania, sebagaimana ditandai di OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Tempat untuk bekerja",
+    "Perpustakaan dan ruang kerja bersama dalam satu peta."
+   ],
+   [
+    "📵",
+    "Tidak ada sinyal?",
+    "Laporkan dengan satu ketukan."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah semuanya gratis?",
+    "Belum tentu. Ruang kerja bersama sering berbayar dan sebagian tempat mengharapkan Anda memesan. Tanyakan di tempat."
+   ],
+   [
+    "Apakah jaringannya aman?",
+    "Aplikasi tidak memeriksanya. Hindari urusan sensitif di Wi-Fi publik."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "wlan": "Wi-Fi",
+  "customers": "khusus pelanggan",
+  "library": "perpustakaan",
+  "coworking_space": "ruang kerja bersama",
+  "cafe": "kafe"
+ },
+ "filters": {
+  "free": "📶 Internet gratis",
+  "lib": "📚 Perpustakaan"
+ }
+}
