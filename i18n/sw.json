@@ -1,0 +1,58 @@
+{
+ "tagline": "intaneti ya bure na mahali pa kufanyia kazi",
+ "singular": "Mahali",
+ "fields": {
+  "internet_access": "Intaneti",
+  "internet_access:fee": "Intaneti ya kulipia",
+  "internet_access:ssid": "Mtandao",
+  "amenity": "Aina",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu"
+ },
+ "reports": {
+  "ok": "✅ Kinafanya kazi",
+  "broken": "📵 Hakuna intaneti",
+  "closed": "⛔ Imefungwa"
+ },
+ "landing": {
+  "headline": "Nitapata wapi Wi-Fi na meza?",
+  "lead": "Mahali penye intaneti ya bure, maktaba na vyumba vya kazi vya pamoja nchini Romania, kama ilivyowekwa katika OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Mahali pa kufanyia kazi",
+    "Maktaba na vyumba vya kazi kwenye ramani moja."
+   ],
+   [
+    "📵",
+    "Hakuna mawimbi?",
+    "Ripoti kwa mguso mmoja."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, kila kitu ni bure?",
+    "Si lazima. Vyumba vya kazi mara nyingi hulipiwa na baadhi ya mahali wanatarajia uagize kitu. Uliza hapo."
+   ],
+   [
+    "Je, mitandao ni salama?",
+    "Programu haiikagui. Epuka mambo nyeti kwenye Wi-Fi ya umma."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "wlan": "Wi-Fi",
+  "customers": "wateja tu",
+  "library": "maktaba",
+  "coworking_space": "chumba cha kazi cha pamoja",
+  "cafe": "mkahawa"
+ },
+ "filters": {
+  "free": "📶 Intaneti ya bure",
+  "lib": "📚 Maktaba"
+ }
+}
