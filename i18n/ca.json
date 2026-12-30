@@ -1,0 +1,58 @@
+{
+ "tagline": "internet gratis i llocs per treballar",
+ "singular": "Lloc",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet de pagament",
+  "internet_access:ssid": "Xarxa",
+  "amenity": "Tipus",
+  "wheelchair": "Accés amb cadira de rodes",
+  "opening_hours": "Horari",
+  "phone": "Telèfon"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "📵 Sense internet",
+  "closed": "⛔ Tancat"
+ },
+ "landing": {
+  "headline": "On hi ha Wi-Fi i taula?",
+  "lead": "Llocs amb internet gratis, biblioteques i espais de cotreball de Romania, tal com estan marcats a OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Lloc de treball",
+    "Biblioteques i cotreball en un sol mapa."
+   ],
+   [
+    "📵",
+    "No hi ha senyal?",
+    "Informeu amb un toc."
+   ]
+  ],
+  "faq": [
+   [
+    "Tot és gratuït?",
+    "No necessàriament. El cotreball sol ser de pagament i alguns llocs esperen que consumiu. Pregunteu allà."
+   ],
+   [
+    "Les xarxes són segures?",
+    "L'aplicació no les comprova. Eviteu operacions sensibles en Wi-Fi públiques."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "wlan": "Wi-Fi",
+  "customers": "només clients",
+  "library": "biblioteca",
+  "coworking_space": "espai de cotreball",
+  "cafe": "cafeteria"
+ },
+ "filters": {
+  "free": "📶 Internet gratis",
+  "lib": "📚 Biblioteques"
+ }
+}
