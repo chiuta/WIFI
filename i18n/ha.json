@@ -1,0 +1,58 @@
+{
+ "tagline": "intanet kyauta da wuraren aiki",
+ "singular": "Wuri",
+ "fields": {
+  "internet_access": "Intanet",
+  "internet_access:fee": "Intanet na biya",
+  "internet_access:ssid": "Sunan hanyar sadarwa",
+  "amenity": "Iri",
+  "wheelchair": "Shigar keken guragu",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "broken": "📵 Babu intanet",
+  "closed": "⛔ A rufe"
+ },
+ "landing": {
+  "headline": "A ina zan sami Wi-Fi da teburin aiki?",
+  "lead": "Wurare masu intanet kyauta, ɗakunan karatu da wuraren aiki na haɗin gwiwa a Romania, kamar yadda aka yi musu alama a OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Wurin aiki",
+    "Ɗakunan karatu da wuraren aiki na haɗin gwiwa a taswira ɗaya."
+   ],
+   [
+    "📵",
+    "Babu sigina?",
+    "Ba da rahoto da dannawa ɗaya."
+   ]
+  ],
+  "faq": [
+   [
+    "Komai kyauta ne?",
+    "Ba lallai ba. Yawanci ana biyan wurin aiki na haɗin gwiwa, wasu wurare kuma suna tsammanin ka sayi wani abu. Tambayi a wurin."
+   ],
+   [
+    "Hanyoyin sadarwar suna da aminci?",
+    "Manhajar ba ta bincika su. Ka guji ayyuka masu muhimmancin sirri a kan Wi-Fi na jama'a."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "wlan": "Wi-Fi",
+  "customers": "abokan ciniki kawai",
+  "library": "ɗakin karatu",
+  "coworking_space": "wurin aiki na haɗin gwiwa",
+  "cafe": "gidan shan kofi"
+ },
+ "filters": {
+  "free": "📶 Intanet kyauta",
+  "lib": "📚 Ɗakunan karatu"
+ }
+}

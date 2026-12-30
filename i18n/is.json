@@ -1,0 +1,58 @@
+{
+ "tagline": "ókeypis net og staðir til að vinna",
+ "singular": "Staður",
+ "fields": {
+  "internet_access": "Net",
+  "internet_access:fee": "Net gegn gjaldi",
+  "internet_access:ssid": "Netkerfi",
+  "amenity": "Tegund",
+  "wheelchair": "Hjólastólaaðgengi",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími"
+ },
+ "reports": {
+  "ok": "✅ Virkar",
+  "broken": "📵 Ekkert net",
+  "closed": "⛔ Lokað"
+ },
+ "landing": {
+  "headline": "Hvar fæ ég Wi-Fi og skrifborð?",
+  "lead": "Staðir með ókeypis neti, bókasöfn og samvinnurými í Rúmeníu, eins og þau eru merkt í OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Staður til að vinna",
+    "Bókasöfn og samvinnurými á einu korti."
+   ],
+   [
+    "📵",
+    "Ekkert samband?",
+    "Tilkynntu það með einni snertingu."
+   ]
+  ],
+  "faq": [
+   [
+    "Er allt ókeypis?",
+    "Ekki endilega. Samvinnurými kosta oft og sums staðar er ætlast til að pantað sé. Spyrðu á staðnum."
+   ],
+   [
+    "Eru netkerfin örugg?",
+    "Appið kannar þau ekki. Forðastu viðkvæm verkefni á opnu Wi-Fi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "wlan": "Wi-Fi",
+  "customers": "aðeins fyrir viðskiptavini",
+  "library": "bókasafn",
+  "coworking_space": "samvinnurými",
+  "cafe": "kaffihús"
+ },
+ "filters": {
+  "free": "📶 Ókeypis net",
+  "lib": "📚 Bókasöfn"
+ }
+}

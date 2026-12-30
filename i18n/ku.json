@@ -1,0 +1,58 @@
+{
+ "tagline": "înterneta belaş û cihên xebatê",
+ "singular": "Cih",
+ "fields": {
+  "internet_access": "Înternet",
+  "internet_access:fee": "Înterneta bi pere",
+  "internet_access:ssid": "Tor",
+  "amenity": "Cure",
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "broken": "📵 Înternet tune",
+  "closed": "⛔ Girtî"
+ },
+ "landing": {
+  "headline": "Ez li ku dikarim Wi-Fi û maseyekê bibînim?",
+  "lead": "Cihên bi înterneta belaş, pirtûkxane û cihên hevxebatê li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin.",
+  "cards": [
+   [
+    "📚",
+    "Cihekî ji bo xebatê",
+    "Pirtûkxane û hevxebat li ser nexşeyekê."
+   ],
+   [
+    "📵",
+    "Sînyal tune?",
+    "Bi tikandinekê ragihîne."
+   ]
+  ],
+  "faq": [
+   [
+    "Her tişt belaş e?",
+    "Ne bi mecbûrî. Hevxebat gelek caran bi pere ye û hin cih li bendê ne ku tu tiştekî bixwazî. Li wir bipirse."
+   ],
+   [
+    "Tor ewle ne?",
+    "Sepan wan kontrol nake. Li ser Wi-Fi ya giştî ji karên hesas dûr bisekine."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "wlan": "Wi-Fi",
+  "customers": "tenê ji bo mişteriyan",
+  "library": "pirtûkxane",
+  "coworking_space": "cihê hevxebatê",
+  "cafe": "qehwexane"
+ },
+ "filters": {
+  "free": "📶 Înterneta belaş",
+  "lib": "📚 Pirtûkxane"
+ }
+}

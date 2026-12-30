@@ -1,0 +1,58 @@
+{
+ "tagline": "pulsuz internet və işləmək üçün yerlər",
+ "singular": "Yer",
+ "fields": {
+  "internet_access": "İnternet",
+  "internet_access:fee": "Ödənişli internet",
+  "internet_access:ssid": "Şəbəkə",
+  "amenity": "Növ",
+  "wheelchair": "Əlil arabası ilə giriş",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ İşləyir",
+  "broken": "📵 İnternet yoxdur",
+  "closed": "⛔ Bağlıdır"
+ },
+ "landing": {
+  "headline": "Wi-Fi və iş masasını harada tapa bilərəm?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi pulsuz internetli yerlər, kitabxanalar və kovorkinq məkanları.",
+  "cards": [
+   [
+    "📚",
+    "İşləmək üçün yer",
+    "Kitabxanalar və kovorkinq bir xəritədə."
+   ],
+   [
+    "📵",
+    "Siqnal yoxdur?",
+    "Bir toxunuşla bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Hər şey pulsuzdur?",
+    "Mütləq deyil. Kovorkinq çox vaxt ödənişlidir və bəzi məkanlar sifariş verməyinizi gözləyir. Yerində soruşun."
+   ],
+   [
+    "Şəbəkələr təhlükəsizdirmi?",
+    "Tətbiq onları yoxlamır. İctimai Wi-Fi-da həssas əməliyyatlardan çəkinin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "wlan": "Wi-Fi",
+  "customers": "yalnız müştərilər üçün",
+  "library": "kitabxana",
+  "coworking_space": "kovorkinq məkanı",
+  "cafe": "kafe"
+ },
+ "filters": {
+  "free": "📶 Pulsuz internet",
+  "lib": "📚 Kitabxanalar"
+ }
+}

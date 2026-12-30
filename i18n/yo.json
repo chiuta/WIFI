@@ -1,0 +1,58 @@
+{
+ "tagline": "íńtánẹ́ẹ̀tì ọ̀fẹ́ àti ibi iṣẹ́",
+ "singular": "Ibi",
+ "fields": {
+  "internet_access": "Íńtánẹ́ẹ̀tì",
+  "internet_access:fee": "Íńtánẹ́ẹ̀tì olówó",
+  "internet_access:ssid": "Nẹ́tíwọ́ọ̀kì",
+  "amenity": "Irú",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "broken": "📵 Kò sí íńtánẹ́ẹ̀tì",
+  "closed": "⛔ Ó ti pa"
+ },
+ "landing": {
+  "headline": "Níbo ni mo ti lè rí Wi-Fi àti tábìlì iṣẹ́?",
+  "lead": "Àwọn ibi tó ní íńtánẹ́ẹ̀tì ọ̀fẹ́, ilé ìkàwé àti ibi ìṣiṣẹ́ àjùmọ̀lò ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Ibi láti ṣiṣẹ́",
+    "Àwọn ilé ìkàwé àti ibi ìṣiṣẹ́ àjùmọ̀lò lórí máàpù kan."
+   ],
+   [
+    "📵",
+    "Kò sí ìsopọ̀?",
+    "Jábọ̀ rẹ̀ pẹ̀lú ìtẹ̀ kan."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé gbogbo rẹ̀ jẹ́ ọ̀fẹ́?",
+    "Kì í ṣe dandan. A sábà máa ń sanwó fún ibi ìṣiṣẹ́ àjùmọ̀lò, àwọn ibì kan sì ń retí pé kí o ra nǹkan. Béèrè níbẹ̀."
+   ],
+   [
+    "Ṣé àwọn nẹ́tíwọ́ọ̀kì náà wà láìléwu?",
+    "Áàpù náà kì í ṣàyẹ̀wò wọn. Yẹra fún iṣẹ́ àṣírí lórí Wi-Fi gbangba."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "wlan": "Wi-Fi",
+  "customers": "àwọn oníbàárà nìkan",
+  "library": "ilé ìkàwé",
+  "coworking_space": "ibi ìṣiṣẹ́ àjùmọ̀lò",
+  "cafe": "ilé ìmu kọfí"
+ },
+ "filters": {
+  "free": "📶 Íńtánẹ́ẹ̀tì ọ̀fẹ́",
+  "lib": "📚 Àwọn ilé ìkàwé"
+ }
+}

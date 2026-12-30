@@ -1,0 +1,58 @@
+{
+ "tagline": "internet bilaash ah iyo meelo lagu shaqeeyo",
+ "singular": "Goob",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet lacag ah",
+  "internet_access:ssid": "Shabakad",
+  "amenity": "Nooca",
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "broken": "📵 Internet ma jiro",
+  "closed": "⛔ Wuu xiran yahay"
+ },
+ "landing": {
+  "headline": "Xaggee ka heli karaa Wi-Fi iyo miis?",
+  "lead": "Goobaha leh internet bilaash ah, maktabadaha iyo goobaha wadajirka loogu shaqeeyo (coworking) ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Meel lagu shaqeeyo",
+    "Maktabado iyo coworking oo hal khariidad ku yaal."
+   ],
+   [
+    "📵",
+    "Signal ma jiro?",
+    "Hal taabasho ku soo sheeg."
+   ]
+  ],
+  "faq": [
+   [
+    "Wax walba ma bilaash baa?",
+    "Daruuri maaha. Coworking badanaa lacag ayaa lagu bixiyaa, goobaha qaarkoodna waxay filayaan inaad wax dalbato. Goobta weydii."
+   ],
+   [
+    "Shabakaduhu ma ammaan baa?",
+    "App-ku ma hubiyo. Wi-Fi-ga dadweynaha ha ku samayn hawlaha xasaasiga ah."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "wlan": "Wi-Fi",
+  "customers": "macaamiisha oo kaliya",
+  "library": "maktabad",
+  "coworking_space": "goob coworking",
+  "cafe": "makhaayad kafee"
+ },
+ "filters": {
+  "free": "📶 Internet bilaash ah",
+  "lib": "📚 Maktabado"
+ }
+}

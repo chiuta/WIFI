@@ -1,0 +1,58 @@
+{
+ "tagline": "rhyngrwyd am ddim a lleoedd i weithio",
+ "singular": "Lle",
+ "fields": {
+  "internet_access": "Rhyngrwyd",
+  "internet_access:fee": "Rhyngrwyd â thâl",
+  "internet_access:ssid": "Rhwydwaith",
+  "amenity": "Math",
+  "wheelchair": "Mynediad i gadair olwyn",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithio",
+  "broken": "📵 Dim rhyngrwyd",
+  "closed": "⛔ Ar gau"
+ },
+ "landing": {
+  "headline": "Ble caf i Wi-Fi a desg?",
+  "lead": "Lleoedd â rhyngrwyd am ddim, llyfrgelloedd a mannau cydweithio yn Rwmania, fel y'u tagiwyd yn OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Lle i weithio",
+    "Llyfrgelloedd a mannau cydweithio ar un map."
+   ],
+   [
+    "📵",
+    "Dim signal?",
+    "Rhowch wybod amdano ag un tap."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy popeth am ddim?",
+    "Ddim o reidrwydd. Yn aml mae tâl am gydweithio ac mae rhai lleoedd yn disgwyl i chi archebu rhywbeth. Holwch ar y safle."
+   ],
+   [
+    "Ydy'r rhwydweithiau'n ddiogel?",
+    "Nid yw'r ap yn eu gwirio. Osgowch dasgau sensitif ar Wi-Fi cyhoeddus."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "wlan": "Wi-Fi",
+  "customers": "cwsmeriaid yn unig",
+  "library": "llyfrgell",
+  "coworking_space": "man cydweithio",
+  "cafe": "caffi"
+ },
+ "filters": {
+  "free": "📶 Rhyngrwyd am ddim",
+  "lib": "📚 Llyfrgelloedd"
+ }
+}

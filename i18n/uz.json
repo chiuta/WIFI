@@ -1,0 +1,58 @@
+{
+ "tagline": "bepul internet va ishlash joylari",
+ "singular": "Joy",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Pullik internet",
+  "internet_access:ssid": "Tarmoq",
+  "amenity": "Turi",
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Ishlaydi",
+  "broken": "📵 Internet yoʻq",
+  "closed": "⛔ Yopiq"
+ },
+ "landing": {
+  "headline": "Wi-Fi va ish stolini qayerdan topaman?",
+  "lead": "Ruminiyadagi bepul internetli joylar, kutubxonalar va kovorkinglar, OpenStreetMapʼda belgilangani boʻyicha.",
+  "cards": [
+   [
+    "📚",
+    "Ishlash uchun joy",
+    "Kutubxona va kovorkinglar bitta xaritada."
+   ],
+   [
+    "📵",
+    "Signal yoʻqmi?",
+    "Bir bosishda xabar qiling."
+   ]
+  ],
+  "faq": [
+   [
+    "Hammasi bepulmi?",
+    "Shart emas. Kovorking koʻpincha pullik, baʼzi joylar esa buyurtma berishingizni kutadi. Joyida soʻrang."
+   ],
+   [
+    "Tarmoqlar xavfsizmi?",
+    "Ilova ularni tekshirmaydi. Ommaviy Wi-Fiʼda maxfiy maʼlumotli ishlardan saqlaning."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "wlan": "Wi-Fi",
+  "customers": "faqat mijozlar uchun",
+  "library": "kutubxona",
+  "coworking_space": "kovorking",
+  "cafe": "kafe"
+ },
+ "filters": {
+  "free": "📶 Bepul internet",
+  "lib": "📚 Kutubxonalar"
+ }
+}

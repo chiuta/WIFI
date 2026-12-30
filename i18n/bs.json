@@ -1,0 +1,58 @@
+{
+ "tagline": "besplatan internet i mjesta za rad",
+ "singular": "Mjesto",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet uz plaćanje",
+  "internet_access:ssid": "Mreža",
+  "amenity": "Vrsta",
+  "wheelchair": "Pristup za invalidska kolica",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "broken": "📵 Nema interneta",
+  "closed": "⛔ Zatvoreno"
+ },
+ "landing": {
+  "headline": "Gdje mogu naći Wi-Fi i radni sto?",
+  "lead": "Mjesta s besplatnim internetom, biblioteke i coworking prostori u Rumuniji, kako su označeni u OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Mjesto za rad",
+    "Biblioteke i coworking na jednoj karti."
+   ],
+   [
+    "📵",
+    "Nema signala?",
+    "Prijavite jednim dodirom."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je sve besplatno?",
+    "Ne nužno. Coworking se često plaća, a neki lokali očekuju da nešto naručite. Pitajte na licu mjesta."
+   ],
+   [
+    "Da li su mreže sigurne?",
+    "Aplikacija ih ne provjerava. Izbjegavajte osjetljive radnje na javnoj Wi-Fi mreži."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "wlan": "Wi-Fi",
+  "customers": "samo za goste",
+  "library": "biblioteka",
+  "coworking_space": "coworking prostor",
+  "cafe": "kafić"
+ },
+ "filters": {
+  "free": "📶 Besplatan internet",
+  "lib": "📚 Biblioteke"
+ }
+}

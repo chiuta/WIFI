@@ -1,0 +1,58 @@
+{
+ "tagline": "doako internet eta lan egiteko lekuak",
+ "singular": "Lekua",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Ordainpeko internet",
+  "internet_access:ssid": "Sarea",
+  "amenity": "Mota",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa"
+ },
+ "reports": {
+  "ok": "✅ Badabil",
+  "broken": "📵 Internetik ez",
+  "closed": "⛔ Itxita"
+ },
+ "landing": {
+  "headline": "Non aurki ditzaket Wi-Fia eta mahai bat?",
+  "lead": "Errumaniako doako internet duten lekuak, liburutegiak eta coworking guneak, OpenStreetMap-en etiketatutakoak.",
+  "cards": [
+   [
+    "📚",
+    "Lan egiteko leku bat",
+    "Liburutegiak eta coworking guneak mapa bakarrean."
+   ],
+   [
+    "📵",
+    "Seinalerik ez?",
+    "Jakinarazi sakatze bakarrarekin."
+   ]
+  ],
+  "faq": [
+   [
+    "Dena doakoa da?",
+    "Ez nahitaez. Coworking guneak sarritan ordainpekoak dira eta leku batzuek kontsumitzea espero dute. Galdetu bertan."
+   ],
+   [
+    "Sareak seguruak dira?",
+    "Aplikazioak ez ditu egiaztatzen. Saihestu zeregin sentikorrak Wi-Fi publikoan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "wlan": "Wi-Fi",
+  "customers": "bezeroentzat bakarrik",
+  "library": "liburutegia",
+  "coworking_space": "coworking gunea",
+  "cafe": "kafetegia"
+ },
+ "filters": {
+  "free": "📶 Doako internet",
+  "lib": "📚 Liburutegiak"
+ }
+}

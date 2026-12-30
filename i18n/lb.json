@@ -1,0 +1,58 @@
+{
+ "tagline": "gratis Internet a Plazen fir ze schaffen",
+ "singular": "Plaz",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Bezuelten Internet",
+  "internet_access:ssid": "Netzwierk",
+  "amenity": "Typ",
+  "wheelchair": "Zougang mam Rollstull",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Funktionéiert",
+  "broken": "📵 Keen Internet",
+  "closed": "⛔ Zou"
+ },
+ "landing": {
+  "headline": "Wou fannen ech Wi-Fi an en Aarbechtsdësch?",
+  "lead": "Plaze mat gratis Internet, Bibliothéiken a Coworking-Raim a Rumänien, wéi an OpenStreetMap agedroen.",
+  "cards": [
+   [
+    "📚",
+    "Eng Plaz fir ze schaffen",
+    "Bibliothéiken a Coworking op enger Kaart."
+   ],
+   [
+    "📵",
+    "Kee Signal?",
+    "Mellt et mat engem Tipp."
+   ]
+  ],
+  "faq": [
+   [
+    "Ass alles gratis?",
+    "Net onbedéngt. Coworking ass dacks bezuelt a verschidde Plazen erwaarden eng Bestellung. Frot op der Plaz no."
+   ],
+   [
+    "Sinn d'Netzwierker sécher?",
+    "D'App kontrolléiert se net. Vermeit sensibel Aufgaben op ëffentlechem Wi-Fi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "wlan": "Wi-Fi",
+  "customers": "nëmme fir Clienten",
+  "library": "Bibliothéik",
+  "coworking_space": "Coworking-Raum",
+  "cafe": "Café"
+ },
+ "filters": {
+  "free": "📶 Gratis Internet",
+  "lib": "📚 Bibliothéiken"
+ }
+}

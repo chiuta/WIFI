@@ -1,0 +1,58 @@
+{
+ "tagline": "i-inthanethi yamahhala nezindawo zokusebenzela",
+ "singular": "Indawo",
+ "fields": {
+  "internet_access": "I-inthanethi",
+  "internet_access:fee": "I-inthanethi ekhokhelwayo",
+  "internet_access:ssid": "Inethiwekhi",
+  "amenity": "Uhlobo",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "broken": "📵 Ayikho i-inthanethi",
+  "closed": "⛔ Kuvaliwe"
+ },
+ "landing": {
+  "headline": "Ngiyitholaphi i-Wi-Fi nedeski?",
+  "lead": "Izindawo ezine-inthanethi yamahhala, imitapo yolwazi nezindawo zokusebenzela ezihlanganyelwe (coworking) eRomania, njengoba kumakiwe ku-OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Indawo yokusebenzela",
+    "Imitapo yolwazi nezindawo ze-coworking emephini eyodwa."
+   ],
+   [
+    "📵",
+    "Ayikho isignali?",
+    "Kubike ngokuthepha kanye."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe konke kumahhala?",
+    "Akunjalo ngempela. I-coworking ivame ukukhokhelwa futhi ezinye izindawo zilindele ukuthi uthenge okuthile. Buza lapho."
+   ],
+   [
+    "Ingabe amanethiwekhi aphephile?",
+    "I-app ayiwahloli. Gwema imisebenzi ebucayi ku-Wi-Fi yomphakathi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "wlan": "I-Wi-Fi",
+  "customers": "amakhasimende kuphela",
+  "library": "umtapo wolwazi",
+  "coworking_space": "indawo ye-coworking",
+  "cafe": "ikhefi"
+ },
+ "filters": {
+  "free": "📶 I-inthanethi yamahhala",
+  "lib": "📚 Imitapo yolwazi"
+ }
+}

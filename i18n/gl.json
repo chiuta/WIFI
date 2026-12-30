@@ -1,0 +1,58 @@
+{
+ "tagline": "internet de balde e lugares para traballar",
+ "singular": "Lugar",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet de pagamento",
+  "internet_access:ssid": "Rede",
+  "amenity": "Tipo",
+  "wheelchair": "Acceso en cadeira de rodas",
+  "opening_hours": "Horario",
+  "phone": "Teléfono"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "📵 Sen internet",
+  "closed": "⛔ Pechado"
+ },
+ "landing": {
+  "headline": "Onde hai wifi e unha mesa?",
+  "lead": "Lugares con internet de balde, bibliotecas e espazos de cotraballo de Romanía, segundo están etiquetados en OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Un lugar para traballar",
+    "Bibliotecas e cotraballo nun só mapa."
+   ],
+   [
+    "📵",
+    "Sen sinal?",
+    "Comunícao cun toque."
+   ]
+  ],
+  "faq": [
+   [
+    "É todo de balde?",
+    "Non necesariamente. O cotraballo adoita ser de pagamento e nalgúns locais esperan que consumas. Pregunta no lugar."
+   ],
+   [
+    "Son seguras as redes?",
+    "A aplicación non as comproba. Evita as xestións delicadas en redes wifi públicas."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "wlan": "Wi-Fi",
+  "customers": "só clientela",
+  "library": "biblioteca",
+  "coworking_space": "espazo de cotraballo",
+  "cafe": "cafetería"
+ },
+ "filters": {
+  "free": "📶 Internet de balde",
+  "lib": "📚 Bibliotecas"
+ }
+}
