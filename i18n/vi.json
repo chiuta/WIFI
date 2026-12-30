@@ -1,0 +1,58 @@
+{
+ "tagline": "internet miễn phí và chỗ làm việc",
+ "singular": "Địa điểm",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet trả phí",
+  "internet_access:ssid": "Mạng",
+  "amenity": "Loại",
+  "wheelchair": "Lối cho xe lăn",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại"
+ },
+ "reports": {
+  "ok": "✅ Hoạt động",
+  "broken": "📵 Không có internet",
+  "closed": "⛔ Đã đóng"
+ },
+ "landing": {
+  "headline": "Ở đâu có Wi-Fi và bàn làm việc?",
+  "lead": "Nơi có internet miễn phí, thư viện và không gian làm việc chung ở Romania, theo gắn thẻ trên OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Chỗ làm việc",
+    "Thư viện và không gian làm việc trên một bản đồ."
+   ],
+   [
+    "📵",
+    "Không có sóng?",
+    "Báo bằng một chạm."
+   ]
+  ],
+  "faq": [
+   [
+    "Mọi thứ đều miễn phí?",
+    "Chưa chắc. Không gian làm việc thường thu phí và có nơi mong bạn gọi món. Hãy hỏi tại chỗ."
+   ],
+   [
+    "Mạng có an toàn không?",
+    "Ứng dụng không kiểm tra. Tránh việc nhạy cảm trên Wi-Fi công cộng."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "wlan": "Wi-Fi",
+  "customers": "chỉ cho khách",
+  "library": "thư viện",
+  "coworking_space": "không gian làm việc chung",
+  "cafe": "quán cà phê"
+ },
+ "filters": {
+  "free": "📶 Internet miễn phí",
+  "lib": "📚 Thư viện"
+ }
+}
