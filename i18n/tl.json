@@ -1,0 +1,58 @@
+{
+ "tagline": "libreng internet at mga lugar para magtrabaho",
+ "singular": "Lugar",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet na may bayad",
+  "internet_access:ssid": "Network",
+  "amenity": "Uri",
+  "wheelchair": "Access sa wheelchair",
+  "opening_hours": "Oras",
+  "phone": "Telepono"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "broken": "📵 Walang internet",
+  "closed": "⛔ Sarado"
+ },
+ "landing": {
+  "headline": "Saan ako makakakuha ng Wi-Fi at mesa?",
+  "lead": "Mga lugar na may libreng internet, aklatan at coworking space sa Romania, ayon sa pagkaka-tag sa OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Lugar para magtrabaho",
+    "Mga aklatan at coworking sa iisang mapa."
+   ],
+   [
+    "📵",
+    "Walang signal?",
+    "Iulat ito sa isang tap."
+   ]
+  ],
+  "faq": [
+   [
+    "Libre ba ang lahat?",
+    "Hindi naman tiyak. Madalas may bayad ang coworking at inaasahan ng ilang lugar na umorder ka. Magtanong doon."
+   ],
+   [
+    "Ligtas ba ang mga network?",
+    "Hindi sinusuri ng app ang mga ito. Iwasan ang sensitibong gawain sa pampublikong Wi-Fi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "wlan": "Wi-Fi",
+  "customers": "para sa kostumer lang",
+  "library": "aklatan",
+  "coworking_space": "coworking space",
+  "cafe": "café"
+ },
+ "filters": {
+  "free": "📶 Libreng internet",
+  "lib": "📚 Mga aklatan"
+ }
+}
