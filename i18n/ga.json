@@ -1,0 +1,58 @@
+{
+ "tagline": "idirlíon saor in aisce agus áiteanna oibre",
+ "singular": "Áit",
+ "fields": {
+  "internet_access": "Idirlíon",
+  "internet_access:fee": "Idirlíon íoctha",
+  "internet_access:ssid": "Líonra",
+  "amenity": "Cineál",
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón"
+ },
+ "reports": {
+  "ok": "✅ Ag obair",
+  "broken": "📵 Gan idirlíon",
+  "closed": "⛔ Dúnta"
+ },
+ "landing": {
+  "headline": "Cá bhfaighidh mé Wi-Fi agus deasc?",
+  "lead": "Áiteanna le hidirlíon saor in aisce, leabharlanna agus spásanna comhoibrithe sa Rómáin, mar atá in OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Áit le bheith ag obair",
+    "Leabharlanna agus spásanna comhoibrithe ar léarscáil amháin."
+   ],
+   [
+    "📵",
+    "Gan chomhartha?",
+    "Tuairiscigh é le tapáil amháin."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil gach rud saor in aisce?",
+    "Ní gá. Is minic a íoctar as spás comhoibrithe agus bíonn súil le hordú in áiteanna. Fiafraigh ar an láthair."
+   ],
+   [
+    "An bhfuil na líonraí sábháilte?",
+    "Ní sheiceálann an aip iad. Seachain gnóthaí íogaire ar Wi-Fi poiblí."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "wlan": "Wi-Fi",
+  "customers": "custaiméirí amháin",
+  "library": "leabharlann",
+  "coworking_space": "spás comhoibrithe",
+  "cafe": "caifé"
+ },
+ "filters": {
+  "free": "📶 Idirlíon saor in aisce",
+  "lib": "📚 Leabharlanna"
+ }
+}

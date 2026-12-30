@@ -1,0 +1,58 @@
+{
+ "tagline": "internet b’xejn u postijiet għax-xogħol",
+ "singular": "Post",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet bi ħlas",
+  "internet_access:ssid": "Netwerk",
+  "amenity": "Tip",
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Jaħdem",
+  "broken": "📵 Bla internet",
+  "closed": "⛔ Magħluq"
+ },
+ "landing": {
+  "headline": "Fejn insib Wi-Fi u skrivanija?",
+  "lead": "Postijiet b’internet b’xejn, libreriji u spazji ta’ coworking fir-Rumanija, kif immarkati f’OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Post fejn taħdem",
+    "Libreriji u coworking fuq mappa waħda."
+   ],
+   [
+    "📵",
+    "Bla sinjal?",
+    "Irrapportah b’tektika waħda."
+   ]
+  ],
+  "faq": [
+   [
+    "Kollox b’xejn?",
+    "Mhux bilfors. Il-coworking spiss bi ħlas u xi postijiet jistennew li tordna. Staqsi fuq il-post."
+   ],
+   [
+    "In-netwerks sikuri?",
+    "L-app ma tiċċekkjahomx. Evita affarijiet sensittivi fuq Wi-Fi pubbliku."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "wlan": "Wi-Fi",
+  "customers": "klijenti biss",
+  "library": "librerija",
+  "coworking_space": "spazju ta’ coworking",
+  "cafe": "kafetterija"
+ },
+ "filters": {
+  "free": "📶 Internet b’xejn",
+  "lib": "📚 Libreriji"
+ }
+}

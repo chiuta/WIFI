@@ -1,0 +1,58 @@
+{
+ "tagline": "tasuta internet ja töökohad",
+ "singular": "Koht",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Tasuline internet",
+  "internet_access:ssid": "Võrk",
+  "amenity": "Tüüp",
+  "wheelchair": "Ratastooliga ligipääs",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "broken": "📵 Internetti pole",
+  "closed": "⛔ Suletud"
+ },
+ "landing": {
+  "headline": "Kust leida wifi ja laud?",
+  "lead": "Rumeenia tasuta internetiga kohad, raamatukogud ja ühiskontorid OpenStreetMapi järgi.",
+  "cards": [
+   [
+    "📚",
+    "Koht töötamiseks",
+    "Raamatukogud ja ühiskontorid ühel kaardil."
+   ],
+   [
+    "📵",
+    "Levi pole?",
+    "Teata sellest ühe puudutusega."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas kõik on tasuta?",
+    "Mitte tingimata. Ühiskontor on sageli tasuline ja mõnes kohas oodatakse tellimust. Küsi kohapeal."
+   ],
+   [
+    "Kas võrgud on turvalised?",
+    "Rakendus neid ei kontrolli. Väldi avalikus wifis tundlikke toiminguid."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "wlan": "Wi-Fi",
+  "customers": "ainult klientidele",
+  "library": "raamatukogu",
+  "coworking_space": "ühiskontor",
+  "cafe": "kohvik"
+ },
+ "filters": {
+  "free": "📶 Tasuta internet",
+  "lib": "📚 Raamatukogud"
+ }
+}

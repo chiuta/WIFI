@@ -1,0 +1,58 @@
+{
+ "tagline": "brezplačen internet in kraji za delo",
+ "singular": "Kraj",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Plačljiv internet",
+  "internet_access:ssid": "Omrežje",
+  "amenity": "Vrsta",
+  "wheelchair": "Dostop z vozičkom",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Deluje",
+  "broken": "📵 Ni interneta",
+  "closed": "⛔ Zaprto"
+ },
+ "landing": {
+  "headline": "Kje dobim Wi-Fi in mizo?",
+  "lead": "Kraji z brezplačnim internetom, knjižnice in prostori za sodelo v Romuniji po OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Kraj za delo",
+    "Knjižnice in sodelovni prostori na enem zemljevidu."
+   ],
+   [
+    "📵",
+    "Ni signala?",
+    "Sporočite z enim dotikom."
+   ]
+  ],
+  "faq": [
+   [
+    "Je vse brezplačno?",
+    "Ne nujno. Sodelovni prostori so pogosto plačljivi, ponekod pričakujejo naročilo. Vprašajte na kraju."
+   ],
+   [
+    "So omrežja varna?",
+    "Aplikacija jih ne preverja. Na javnem Wi-Fi se izogibajte občutljivim opravilom."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "wlan": "Wi-Fi",
+  "customers": "samo za stranke",
+  "library": "knjižnica",
+  "coworking_space": "prostor za sodelo",
+  "cafe": "kavarna"
+ },
+ "filters": {
+  "free": "📶 Brezplačen internet",
+  "lib": "📚 Knjižnice"
+ }
+}

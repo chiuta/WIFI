@@ -1,0 +1,58 @@
+{
+ "tagline": "gratis internet en werkplekken",
+ "singular": "Plek",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Betaald internet",
+  "internet_access:ssid": "Netwerk",
+  "amenity": "Type",
+  "wheelchair": "Rolstoeltoegang",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Werkt",
+  "broken": "📵 Geen internet",
+  "closed": "⛔ Gesloten"
+ },
+ "landing": {
+  "headline": "Waar vind ik wifi en een bureau?",
+  "lead": "Plekken met gratis internet, bibliotheken en coworkingruimtes in Roemenië uit OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Een werkplek",
+    "Bibliotheken en coworking op één kaart."
+   ],
+   [
+    "📵",
+    "Geen signaal?",
+    "Meld het met één tik."
+   ]
+  ],
+  "faq": [
+   [
+    "Is alles gratis?",
+    "Niet per se. Coworking is vaak betaald en sommige zaken verwachten een bestelling. Vraag het ter plaatse."
+   ],
+   [
+    "Zijn de netwerken veilig?",
+    "De app controleert ze niet. Vermijd gevoelige zaken op openbare wifi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "wlan": "Wi-Fi",
+  "customers": "alleen voor klanten",
+  "library": "bibliotheek",
+  "coworking_space": "coworkingruimte",
+  "cafe": "café"
+ },
+ "filters": {
+  "free": "📶 Gratis internet",
+  "lib": "📚 Bibliotheken"
+ }
+}

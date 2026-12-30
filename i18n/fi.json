@@ -1,0 +1,58 @@
+{
+ "tagline": "ilmainen netti ja työskentelypaikat",
+ "singular": "Paikka",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Maksullinen netti",
+  "internet_access:ssid": "Verkko",
+  "amenity": "Tyyppi",
+  "wheelchair": "Esteetön pyörätuolilla",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin"
+ },
+ "reports": {
+  "ok": "✅ Toimii",
+  "broken": "📵 Ei nettiä",
+  "closed": "⛔ Suljettu"
+ },
+ "landing": {
+  "headline": "Mistä wifi ja työpöytä?",
+  "lead": "Romanian ilmaisen netin paikat, kirjastot ja yhteistyötilat OpenStreetMapin mukaan.",
+  "cards": [
+   [
+    "📚",
+    "Paikka työntekoon",
+    "Kirjastot ja yhteistyötilat samalla kartalla."
+   ],
+   [
+    "📵",
+    "Ei signaalia?",
+    "Ilmoita yhdellä napautuksella."
+   ]
+  ],
+  "faq": [
+   [
+    "Onko kaikki ilmaista?",
+    "Ei välttämättä. Yhteistyötila on usein maksullinen ja joissain paikoissa odotetaan tilausta. Kysy paikan päällä."
+   ],
+   [
+    "Ovatko verkot turvallisia?",
+    "Sovellus ei tarkista niitä. Vältä arkaluonteisia asioita julkisessa wifissä."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "wlan": "Wi-Fi",
+  "customers": "vain asiakkaille",
+  "library": "kirjasto",
+  "coworking_space": "yhteistyötila",
+  "cafe": "kahvila"
+ },
+ "filters": {
+  "free": "📶 Ilmainen netti",
+  "lib": "📚 Kirjastot"
+ }
+}

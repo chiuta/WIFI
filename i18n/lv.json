@@ -1,0 +1,58 @@
+{
+ "tagline": "bezmaksas internets un vietas darbam",
+ "singular": "Vieta",
+ "fields": {
+  "internet_access": "Internets",
+  "internet_access:fee": "Maksas internets",
+  "internet_access:ssid": "Tīkls",
+  "amenity": "Tips",
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "broken": "📵 Nav interneta",
+  "closed": "⛔ Slēgts"
+ },
+ "landing": {
+  "headline": "Kur atrast Wi-Fi un galdu?",
+  "lead": "Vietas ar bezmaksas internetu, bibliotēkas un koprades telpas Rumānijā pēc OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Vieta darbam",
+    "Bibliotēkas un koprade vienā kartē."
+   ],
+   [
+    "📵",
+    "Nav signāla?",
+    "Ziņo ar vienu pieskārienu."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai viss ir par velti?",
+    "Ne obligāti. Koprade bieži ir par maksu, un dažviet gaida pasūtījumu. Jautā uz vietas."
+   ],
+   [
+    "Vai tīkli ir droši?",
+    "Lietotne tos nepārbauda. Publiskā Wi-Fi izvairies no sensitīvām darbībām."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "wlan": "Wi-Fi",
+  "customers": "tikai klientiem",
+  "library": "bibliotēka",
+  "coworking_space": "koprades telpa",
+  "cafe": "kafejnīca"
+ },
+ "filters": {
+  "free": "📶 Bezmaksas internets",
+  "lib": "📚 Bibliotēkas"
+ }
+}

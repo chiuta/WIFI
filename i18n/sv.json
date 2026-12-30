@@ -1,0 +1,58 @@
+{
+ "tagline": "gratis internet och arbetsplatser",
+ "singular": "Plats",
+ "fields": {
+  "internet_access": "Internet",
+  "internet_access:fee": "Internet mot betalning",
+  "internet_access:ssid": "Nätverk",
+  "amenity": "Typ",
+  "wheelchair": "Rullstolsanpassat",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Fungerar",
+  "broken": "📵 Inget internet",
+  "closed": "⛔ Stängt"
+ },
+ "landing": {
+  "headline": "Var hittar jag wifi och ett bord?",
+  "lead": "Platser med gratis internet, bibliotek och kontorshotell i Rumänien från OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "En plats att jobba",
+    "Bibliotek och coworking på en karta."
+   ],
+   [
+    "📵",
+    "Ingen signal?",
+    "Rapportera det med ett tryck."
+   ]
+  ],
+  "faq": [
+   [
+    "Är allt gratis?",
+    "Inte nödvändigtvis. Coworking kostar ofta och vissa ställen väntar sig en beställning. Fråga på plats."
+   ],
+   [
+    "Är näten säkra?",
+    "Appen kontrollerar dem inte. Undvik känsliga ärenden på offentligt wifi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "wlan": "Wi-Fi",
+  "customers": "bara för kunder",
+  "library": "bibliotek",
+  "coworking_space": "coworkinglokal",
+  "cafe": "kafé"
+ },
+ "filters": {
+  "free": "📶 Gratis internet",
+  "lib": "📚 Bibliotek"
+ }
+}

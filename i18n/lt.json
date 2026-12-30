@@ -1,0 +1,58 @@
+{
+ "tagline": "nemokamas internetas ir vietos darbui",
+ "singular": "Vieta",
+ "fields": {
+  "internet_access": "Internetas",
+  "internet_access:fee": "Mokamas internetas",
+  "internet_access:ssid": "Tinklas",
+  "amenity": "Tipas",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "broken": "📵 Nėra interneto",
+  "closed": "⛔ Uždaryta"
+ },
+ "landing": {
+  "headline": "Kur rasti „Wi-Fi“ ir stalą?",
+  "lead": "Vietos su nemokamu internetu, bibliotekos ir bendradarbystės erdvės Rumunijoje pagal OpenStreetMap.",
+  "cards": [
+   [
+    "📚",
+    "Vieta dirbti",
+    "Bibliotekos ir bendradarbystė viename žemėlapyje."
+   ],
+   [
+    "📵",
+    "Nėra signalo?",
+    "Praneškite vienu bakstelėjimu."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar viskas nemokama?",
+    "Nebūtinai. Bendradarbystė dažnai mokama, kai kur tikimasi užsakymo. Klauskite vietoje."
+   ],
+   [
+    "Ar tinklai saugūs?",
+    "Programėlė jų netikrina. Viešame „Wi-Fi“ venkite jautrių veiksmų."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "wlan": "Wi-Fi",
+  "customers": "tik klientams",
+  "library": "biblioteka",
+  "coworking_space": "bendradarbystės erdvė",
+  "cafe": "kavinė"
+ },
+ "filters": {
+  "free": "📶 Nemokamas internetas",
+  "lib": "📚 Bibliotekos"
+ }
+}
