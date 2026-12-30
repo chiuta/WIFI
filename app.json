@@ -7,7 +7,7 @@
   "color": "#01579b",
   "data": "https://chiuta.ro/vatra-date/wifi/",
   "tag": "vatra-wifi",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "fields": {
     "internet_access": "Internet",
     "internet_access:fee": "Internet cu plată",
